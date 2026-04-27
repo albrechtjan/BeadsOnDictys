@@ -1,4 +1,9 @@
 The MATLAB .mat files in this folder contain the bead trajectories analyzed in the paper *"Likelihood-Based Heterogeneity Inference Reveals Non-Stationary Effects in Biohybrid Cell-Cargo Transport"* by Albrecht, Dautzenberg, Opper, Beta, and Großmann. 
+
+Journal Reference: [Phys. Rev. Research 8, 013106](https://doi.org/10.1103/pvsc-8sbp)
+
+The data is also available via [Zenodo](https://zenodo.org/records/17804335).
+
 There is one file for each of the 4 bead sizes:
 - 29 um
 - 46 um
